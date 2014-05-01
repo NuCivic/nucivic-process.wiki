@@ -3,7 +3,7 @@ Welcome to the nucivic-process wiki!
 
 ## to be classified
 
-**DKAN Release: Create a new Amazon/AWS EC2 AMI**
+**[HOWTO: Build a DKAN Amazon AWS AMI](https://github.com/nuams/nucivic-process/wiki/Create-a-DKAN-AMI-(AWS-EC2))**
 
 
 
