@@ -56,14 +56,39 @@ https://drupal.org/project/dkan
 
 ## Generate a new AMI from build server
 
-Amazon AWS Marketplace requires specific security and operational tasks to be completed before an AMI can safely be shared to the public.  References:
+Amazon AWS Marketplace requires specific security and operational tasks to be completed before an AMI can safely be shared to the public.  Essentially, we're deleting all system and user SSH keys. References:
 
 * [Intro to AMI Marketplace](https://aws.amazon.com/marketplace/help/201231340/ref=help_ln_sibling)
 * [Marketplace AMI Developers' Security Guide](https://aws.amazon.com/marketplace/help/200897460)
 * [AWS help doc with extra security steps](https://aws.amazon.com/articles/0155828273219400)
 * [Latest version of security/ops guidelines for Shared Linux AMIs](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/building-shared-amis.html)
 
+### Secure the build instance
+
 If you haven't already, review the four links above and then perform the steps outlined in the "Latest version of security/ops guidelines" document.  If there are any suggestions in any of the other materials not covered in that document, and you're unsure whether to follow those suggestions, contact a colleague from the DevOps team.
+
+### Generate the AMI
+
+* Return to the AWS Console and go to EC2 > Instances
+* Select the build instance from the instance list
+* From the Actions menu, select Create Image
+* Complete the Create Image form with the following information:
+ * Image name: DKAN 1.0-aws_eval-0  (or similar depending on version and build number)
+ * Image description: built [today's date] for AWS evaluation
+ * Leave other defaults and click "Create Image."
+* Once dashboard indicates imaging is complete, proceed.
+
+### Share the AMI
+
+* In the AWS Console, go to EC2 > (Images >) AMIs
+* Select your new AMI and click Actions > Copy AMI
+* Set your destination region to US East (N. Virginia) and update your description to match the image description added in the previous step; click Copy Image
+* In the confirmation message, click the link to view the AMI list in the US East region to see your copy progress.
+* 
+
+* Sharing IDs for Amazon entities are:
+ * 679593333241 for AWS Marketplace (needs accompanying product load form submitted by FP)
+ * 076768988311 for Amazon City on a Cloud (needs email to Sri @ Amazon notifying of new image)
 
 
 
