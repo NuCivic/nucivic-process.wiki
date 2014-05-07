@@ -83,12 +83,14 @@ If you haven't already, review the four links above and then perform the steps o
 * In the AWS Console, go to EC2 > (Images >) AMIs
 * Select your new AMI and click Actions > Copy AMI
 * Set your destination region to US East (N. Virginia) and update your description to match the image description added in the previous step; click Copy Image
-* In the confirmation message, click the link to view the AMI list in the US East region to see your copy progress.
-* 
-
-* Sharing IDs for Amazon entities are:
- * 679593333241 for AWS Marketplace (needs accompanying product load form submitted by FP)
- * 076768988311 for Amazon City on a Cloud (needs email to Sri @ Amazon notifying of new image)
+* In the confirmation message, click the link to view the AMI list in the US East region to see your copy progress.  
+* When your AMI is listed as "Available," name it "DKAN x.y EVAL AMI"
+* With your AMI selected, choose Actions > Modify Image Permissions
+ * If this AMI will be publicly shared as an evaluation copy, choose Public
+ * If this AMI will only be shared with Amazon partner entities or another private entity, select private and add the entities below:
+ * Sharing IDs for Amazon entities are:
+  * 679593333241 for AWS Marketplace (needs accompanying product load form submitted by FP)
+  * 076768988311 for Amazon City on a Cloud (needs email to Sri @ Amazon notifying of new image)
 
 
 
