@@ -19,7 +19,7 @@
 
 At this point, you should have a fully-functional and updated LAMP server ready for the DKAN installation.
 
-## Install DKAN
+## Install DKAN on build server
 
 ### Create MySQL database
 * Login to the server's phpMyAdmin console using the credentials: _root / mysqlrootpassword_
@@ -45,11 +45,25 @@ https://drupal.org/project/dkan
 
 ### Installing DKAN
 
-* Visit [your amazon instance's public DNS] in a web browser to trigger installation of DKAN
-* Follow the prompts, using the dkandb/dkandb/dkandb credentials you created earlier
-* Name and customize your site appropriately.  For Amazon AMIs, we use 
-## Generate a new AMI
+* Visit [your amazon instance's public DNS] in a web browser to trigger installation of DKAN.
+* Follow the prompts, using the dkandb/dkandb/dkandb credentials you created earlier.
+* Name and customize your site appropriately.  For Amazon AMIs, we use "DKAN x.y (evaluation AMI)" where x.y is the major.minor version.
+* Don't put a real address in the site email or admin email fields; use "nuams@example.com" or similar.
+* Set username and password both to "admin" (no quotes).
+* Set default country and time zone to "United States" and "America/New York" respectively.
+* UNcheck the "Check for updates automatically" checkbox.
+* Complete the installation and inspect the site to ensure it's operating properly
 
-* XXXXXXXXXX
+## Generate a new AMI from build server
+
+Amazon AWS Marketplace requires specific security and operational tasks to be completed before an AMI can safely be shared to the public.  References:
+
+* [Intro to AMI Marketplace](https://aws.amazon.com/marketplace/help/201231340/ref=help_ln_sibling)
+* [Marketplace AMI Developers' Security Guide](https://aws.amazon.com/marketplace/help/200897460)
+* [AWS help doc with extra security steps](https://aws.amazon.com/articles/0155828273219400)
+* [Latest version of security/ops guidelines for Shared Linux AMIs](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/building-shared-amis.html)
+
+If you haven't already, review the four links above and then perform the steps outlined in the "Latest version of security/ops guidelines" document.  If there are any suggestions in any of the other materials not covered in that document, and you're unsure whether to follow those suggestions, contact a colleague from the DevOps team.
+
 
 
