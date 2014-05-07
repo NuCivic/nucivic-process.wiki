@@ -1,6 +1,6 @@
 In order to use drush commands with pantheon an extra step is required. We must have a **settings.php** file present in the repo to fool drush into believing we are accessing a commonly configured drupal site. This creates quite a dilema because a clean drupal installation creates this **settings.php** file and is usually setup to be ignored by the vcs in the **.gitignore** file.
 
-The way that i deal with it is using a trick from acquia's settings file:
+The way that i deal with it is using a trick from acquia's **settings.php** file:
 
 ```php
 $settings_local = DRUPAL_ROOT . '/' . conf_path() . '/settings.local.php';
