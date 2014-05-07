@@ -7,6 +7,6 @@ Welcome to the nucivic-process wiki!
 
 * [[DKAN compliance with Project Open Data]]
 
-* [[PANTHEON:-Requirements-to-use-drush]]
+* [[PANTHEON: Requirements to use drush]]
 
 
