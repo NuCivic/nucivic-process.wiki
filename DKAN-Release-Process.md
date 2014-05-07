@@ -7,4 +7,5 @@
 
 ### Maybe
 - [ ] Update Nudata Site
-- [ ] 
+- [ ] Update Azure
+- [ ] Update other client sites
