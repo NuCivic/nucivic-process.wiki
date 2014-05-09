@@ -4,7 +4,7 @@
 
 All DKAN sites provide a data catalog at /data.json, as per Project Open Data's [Slash Data Catalog Requirements](http://project-open-data.github.io/catalog/). The catalog is fully compliant with the [Common Core Metadata Schema](http://project-open-data.github.io/schema/), and will pass the [Project Open Data Validator](http://data.civicagency.org/validate?schema=&output=browser&datajson_url=http%3A%2F%2Fdemo.getdkan.com%2Fdata.json) given that all necesary data has been provided when creating datasets (for instance, "cotnact email" is not a required field, but will cause your catalog to fail validation if it is empty for any datasets).
 
-As of 11/23/2013, data catalogs should list themselves as records. The catalog JSON will validate without this, but we are currently seeking clarity on the requirements and will add this when we have it. See: nuams/dkan/issues#129
+As of 11/23/2013, data catalogs should list themselves as records. The catalog JSON will validate without this, but we are currently seeking clarity on the requirements and will add this when we have it. See [this ticket](https://github.com/nuams/dkan/issues/129).
 
 #### Catalog field equivilants
 
@@ -62,7 +62,7 @@ format             | field_upload (filemime)   | Upload              | Resource
 
 There is no requirement to provide syntactic markup within the HTML of an open data website. However, doing so is recomended and the [standard defined in in the catalog guidelines](http://project-open-data.github.io/catalog/#rdfa-lite) is RDFa Lite using the same DCAT vocabulary as the [JSON schema](http://project-open-data.github.io/schema/).
 
-The listings below reflect the current state of DKAN; see nuams/dkan#130 for current work being done to correct and augment these.
+The listings below reflect the current state of DKAN; see [this ticket](https://github.com/nuams/dkan/issues/130) for current work being done to correct and augment these.
 
 On dataset listing pages, the following fields are marked up with DCAT/RDFa Lite:
 
