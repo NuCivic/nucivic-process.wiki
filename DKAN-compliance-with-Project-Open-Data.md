@@ -8,14 +8,14 @@ As of 11/23/2013, data catalogs should list themselves as records. The catalog J
 
 #### Catalog field equivilants
 
-Data catalog field specifications are listed in the Project Open Data [Common Core Metadata Schema](http://project-open-data.github.io/schema/). Drupal fields are used to pull data for the standardized catalog. The following are required fields for all records:
+Data catalog field specifications are listed in the Project Open Data [Common Core Metadata Schema](http://project-open-data.github.io/schema/), based on the [DCAT vocabulary](http://www.w3.org/TR/vocab-dcat/). Drupal fields are used to pull data for the standardized catalog. The following are required fields for all records:
 
 data.json field | DKAN Field                | Field Label         | Content Type
 --------------- | ------------------------- | ------------------- | ------------
 title           | title                     | Title               | Dataset
 description     | body                      | Description         | Dataset
 keyword         | field_tags                | Tags                | Dataset
-modified        | changed                   | n/a                 | Dataset
+modified        | modified_date             | Modified Date       | Dataset
 publisher       | og_group_ref              | Publisher           | Dataset
 contactPoint    | field_contact_name        | Contact Name        | Dataset
 mbox            | field_contact_email       | Contact Email       | Dataset
@@ -58,11 +58,36 @@ accessURL          | field_upload (uri)        | Upload              | Resource
 format             | field_upload (filemime)   | Upload              | Resource
 
 
-#### RDFa Markup
+### RDF Markup
 
-Dataset markup throughout a site also provides [RDFa Lite](http://www.w3.org/TR/rdfa-lite/) metadata within HTML tags. For instance, the sample "Gold Prices in London" dataset will be rendered on a listing page as:
+There is no requirement to provide syntactic markup within the HTML of an open data website. However, doing so is recomended and the [standard defined in in the catalog guidelines](http://project-open-data.github.io/catalog/#rdfa-lite) is RDFa Lite using the same DCAT vocabulary as the [JSON schema](http://project-open-data.github.io/schema/).
 
-    <h2 property="dc:title" datatype=""><a href="/dataset/gold-prices-london-1950-2008-monthly">Gold Prices in London 1950-2008 (Monthly)</a></h2>
+The listings below reflect the current state of DKAN; see nuams/dkan#130 for current work being done to correct and augment these.
+
+On dataset listing pages, the following fields are marked up with DCAT/RDFa Lite:
+
+DKAN dataset field | DCAT RDFa Lite Property
+------------------ | -----------------------
+title              | dc:title
+
+On individual dataset pages, the following fields are marked up with DCAT/RDFa Lite:
+
+DKAN dataset field | DCAT RDFa Lite Property
+------------------ | -----------------------
+title              | dc:title
+uuid (identifier)  | dcterms:identifier
+modified_date      | dcterms:modified
+release_date       | dcterms:issued
+
+For instance, the identifier might be marked up as:
+
+    <div property="dcterms:identifier" class="field-name-field-identifier">ae279f99-a417-4060-97fc-1de1c5a88a21</div>
+
+On these same pages, individual DKAN resources are marked up as DCAT distributions. The entire resource listing is wrapped in a div with property *dcat:Distribution*. 
+
+DKAN resource field | DCAT RDFa Lite Property
+------------------- | -----------------------
+(node URL)          | dcat:accessURL
 
 See [Slash Data Catalog Requirements](http://project-open-data.github.io/catalog/) for more information.
 
