@@ -4,7 +4,7 @@
 
 All DKAN sites provide a data catalog at /data.json, as per Project Open Data's [Slash Data Catalog Requirements](http://project-open-data.github.io/catalog/). The catalog is fully compliant with the [Common Core Metadata Schema](http://project-open-data.github.io/schema/), and will pass the [Project Open Data Validator](http://data.civicagency.org/validate?schema=&output=browser&datajson_url=http%3A%2F%2Fdemo.getdkan.com%2Fdata.json) given that all necesary data has been provided when creating datasets (for instance, "cotnact email" is not a required field, but will cause your catalog to fail validation if it is empty for any datasets).
 
-As of 11/23/2013, Project Open Data also specifies that
+As of 11/23/2013, Project Open Data also <a href="http://project-open-data.github.io/catalog/#inclusion-of-the-public-data-listing-as-a-record">specifies</a> that
 
 > Each ‘data.json’ catalog file should include a record for the data asset that is the data catalog itself.
 
