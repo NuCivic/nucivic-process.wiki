@@ -6,7 +6,7 @@ All DKAN sites provide a data catalog at /data.json, as per Project Open Data's 
 
 As of 11/23/2013, Project Open Data also specifies that
 
-    Each ‘data.json’ catalog file should include a record for the data asset that is the data catalog itself.
+> Each ‘data.json’ catalog file should include a record for the data asset that is the data catalog itself.
 
 DKAN provides a record in data.json for itself, as the first record with an identifier of "1". Settings for catalog-specific fields can be edited at the API settings page at  yourdomain.com/admin/dkan/dataset_api.
 
