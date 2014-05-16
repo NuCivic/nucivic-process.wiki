@@ -23,3 +23,8 @@ The key is to add both remotes to the .git/config file:
   url = git@github.com:nuams/usaid-prototype.git
   fetch = +refs/heads/*:refs/remotes/github/*
 ```
+
+## Managing Branches on Github
+Github will almost always be the "workflow" remote. Feature branches will be managed there and merged in through the UI or through the command line. 
+
+## 
