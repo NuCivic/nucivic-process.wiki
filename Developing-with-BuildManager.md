@@ -31,7 +31,7 @@ These are listed in the build.make file
 
 The main goal of this method is to separate the project into as modular pieces as possible. The way to enforce this is to rebuild the docroot from component pieces. Here is an example from DKAN on how this works:
 
-``
+```
 projects/dkan  (subtree)
 projects/example_module (subtree)
 projects/client_name
@@ -43,7 +43,7 @@ docroot/sites/all/libraries (rebuilt from make)
 docroot/sites/all/modules/client_name --> ../../../../projects/client_name
 docroot/sites/all/modules/features --> ../../../../projects/features
 docroot/sites/all/modules/custom/example_module --> ../../../../projects/example_module
-``
+```
 In the scenario above "client_name" would be the name of the client. "Example module" would be a module that we are working on that we own on behalf of the client.
 
 When a project is rebuilt the docroot is **_destroyed_**. The symlinks are recreated by commands in the buildmanager.config.yml.
