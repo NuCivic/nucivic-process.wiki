@@ -1,7 +1,10 @@
+# Setup
 ## Install BuildManager and DrushSubtree
 
 * https://github.com/WhiteHouse/buildmanager
 * https://github.com/whitehouse/drushsubtree
+
+# Structure
 
 ## Understand BuildManager Structure
 
@@ -24,3 +27,10 @@ These are listed in the build.make file
 ## Patches for Contrib modules
 These are listed in the build.make file
 
+# Updates
+
+## Updating Custom modules
+These are symlinked so don't need to be updated.
+
+## Updating Contrib modules
+These get rebuilt through drush make.
