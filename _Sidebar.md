@@ -5,4 +5,5 @@
 ### Development Processi
 * [Developing with Multiple Remotes](https://github.com/nuams/nucivic-process/wiki/Developing-with-Multiple-Remotes)
 * [Developing with BuildManager](https://github.com/nuams/nucivic-process/wiki/Developing-with-BuildManager)
+* – [Best Practice](https://github.com/nuams/nucivic-process/wiki/Best-Practice)
 * [[Github Branch Process|Github-Shared-Repository-Model]]
