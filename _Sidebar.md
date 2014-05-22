@@ -8,4 +8,4 @@
 * [[Github Branch Process|Github-Shared-Repository-Model]]
 
 ## PM
-* [[Labels and Points]|[Labels-and-Points]]
+* [[Labels and Points|Labels-and-Points]]
