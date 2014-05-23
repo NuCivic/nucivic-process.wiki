@@ -6,6 +6,7 @@
 * [Developing with Multiple Remotes](https://github.com/nuams/nucivic-process/wiki/Developing-with-Multiple-Remotes)
 * [Developing with BuildManager](https://github.com/nuams/nucivic-process/wiki/Developing-with-BuildManager)
 * [[Github Branch Process|Github-Shared-Repository-Model]]
+* [[Ticket Acceptance|Ticket-Acceptance]]
 
 ### PM
 * [[Labels and Points|Labels-and-Points]]
