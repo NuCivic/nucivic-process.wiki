@@ -8,5 +8,8 @@
 * [[Github Branch Process|Github-Shared-Repository-Model]]
 * [[Ticket Acceptance|Ticket-Acceptance]]
 
+### Development How-Tos
+ *[[Behat Tests|Adding-Behat-Tests]]
+
 ### PM
 * [[Labels and Points|Labels-and-Points]]
