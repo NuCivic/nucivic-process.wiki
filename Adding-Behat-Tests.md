@@ -1,22 +1,24 @@
-Notes:
+### Steps
 
-+ Clone git@github.com:tanarurkerem/DrupalExtensionStarterKit.git Starterkit into a folder named test at the repo root or sites/all/test
+1. Clone git@github.com:tanarurkerem/DrupalExtensionStarterKit.git Starterkit into a folder named test at the repo root or sites/all/test
 
-+ Remove .git folder
+2. Remove .git folder
 rm -rf test/.git
 
-+ Add composer
+3. Add composer
 cd test
 composer install
 
-+ Update behat.yml
+4. Update behat.yml
 vim behat.yml
 Update url
 Update 
 
-+ 
-
-
-Glossary
+### Glossary
+#### Tags
+@javascript<br>
+runs javascript session (ie selenium driver)
+@api<br>
+uses drush api
 
 
