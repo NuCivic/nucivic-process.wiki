@@ -18,9 +18,9 @@ Update url```
 
 ### Glossary
 #### Tags
-@javascript<br>
+* @javascript<br>
 runs javascript session (ie selenium driver)
-@api<br>
+* @api<br>
 uses drush api
 
 
