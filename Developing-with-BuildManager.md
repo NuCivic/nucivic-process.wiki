@@ -8,7 +8,8 @@ BuildManager is a Drush extension that:
 ## Secret Sauce
 
 ### Key Concept: Git Subtrees FTW
-Win = <br>
+Win =
+
 1. Stay up to date with upstream projects
 2. Contribute to those upstream project
 
