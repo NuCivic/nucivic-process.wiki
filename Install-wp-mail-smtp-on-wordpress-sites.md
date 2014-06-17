@@ -3,7 +3,7 @@ Download the module from [https://wordpress.org/plugins/wp-mail-smtp/](https://w
 ![](https://lh3.googleusercontent.com/i7bbmuceLi8r45e2fmjgc3MoQMYwg9S47HMvPSucDduITwr8o8KaAyLwnWyM899dAH9YGA-S-Icde7OGiDSH3yrRhab7vylxqVpJ3qASmHZPmn3geTPrvc-nEZ8lkcA72w)
 
   
-Unzip and Place in <site_root>/wp-content/plugins
+Unzip and Place in **<site_root>/wp-content/plugins**
 
 ![](https://lh5.googleusercontent.com/f5PjZSwxBW9CvIvWe2WVbE8mPR3jiyQd2NqlwG3_uiGZ8tUty8PywthOEIRSk-udqA6MRg2lPUdJ11RQBa54LnGL8NMMUbYHCM8muqXi4T5oG1qPOMFsfdcaf_wizGN99Q)
 
