@@ -1,6 +1,6 @@
 ### Steps
 
-1. Clone git@github.com:tanarurkerem/DrupalExtensionStarterKit.git Starterkit into a folder named test at the repo root or sites/all/test
+1. Clone ``git@github.com:tanarurkerem/DrupalExtensionStarterKit.git`` into a folder named test at the repo root or sites/all/test
 
 2. Remove .git folder<br>
 ``rm -rf test/.git``
