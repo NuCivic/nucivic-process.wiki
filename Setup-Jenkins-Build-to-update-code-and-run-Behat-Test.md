@@ -23,7 +23,7 @@ ssh -t webadmin@renault.nuamsdev.com "cd /var/www/usda_dev; git fetch; git pull 
 ### Configure github user
 
 We are using **nuamsmachine** to do all the heavy lifting interacting with github.
-We needed to ssh keys mapped to that github user:
+We needed two ssh keys mapped to that github user:
 
 + jenkins@nuamsdev.com (for github jenkins webhook)
 + webadmin@nuamsdev.com (for the actual pulling on renault and bin/behat execution)
