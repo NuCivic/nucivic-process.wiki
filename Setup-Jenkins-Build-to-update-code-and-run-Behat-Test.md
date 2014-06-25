@@ -1,6 +1,6 @@
 # Setup up Jenkins
 
-I basically follow this gist -> https://gist.github.com/tehfoo/3708738 -> but i implement a few customisations for our use case. 
+I basically follow this gist -> https://gist.github.com/tehfoo/3708738 -> but implement a few customisations for our use case. 
 
 The following are detailed instructions to setup more test scenarios for our projects in jenkins.nuamsdev.com.
 
