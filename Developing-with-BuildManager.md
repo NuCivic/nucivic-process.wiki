@@ -85,10 +85,17 @@ These are listed in the build.make file
 
 Rebuilding needs to occur when upstream changes from subtrees or contrib modules, themes, or libraries are required or new subtrees or contrib items are added.
 
-#### Updating Subtrees
+#### Updating Subtrees (and rebuild)
 `` drush buildmanager-build ``
 
-#### Updating Contrib modules
+#### Updating specific subtress (without rebuild)
+
+```
+# just update the dkan project
+drush subtree pull dkan
+```
+
+#### Rebuilding (without updating subtress)
 These get rebuilt through drush make. You can use:
 
 `` drush buildmanager-build --no-subtrees``
