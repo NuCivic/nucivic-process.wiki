@@ -98,4 +98,4 @@ drush subtree pull dkan
 #### Rebuilding (without updating subtress)
 These get rebuilt through drush make. You can use:
 
-`` drush buildmanager-build --no-subtrees``
+`` drush buildmanager-build  --no-subtree-updates``
