@@ -78,7 +78,7 @@ Rebuilding needs to occur when upstream changes from subtrees or contrib modules
 drush subtree pull dkan
 ```
 
-#### Rebuilding (without updating subtress)
+#### Rebuilding (without updating subtrees)
 These get rebuilt through drush make. You can use:
 
 `` drush buildmanager-build  --no-subtree-updates``
