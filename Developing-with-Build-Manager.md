@@ -1,5 +1,5 @@
 ## What?
-BuildManager is a Drush extension that:
+[Build Manager](https://github.com/WhiteHouse/buildmanager) is a Drush extension that:
 
 1. enforces a structure for maintaining drupal instances
 2. offers a Drush command that makes rebuilding a snap
