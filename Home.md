@@ -9,8 +9,8 @@
 * [[Using drush make in individual modules]]
 
 ### Uncategorized
-*[[DKAN compliance with Project Open Data]]
-*[[Install wp mail smtp on wordpress sites]]*
-*[[Requirements to use drush on Pantheon]]
-*[[RFS Model]]
-*[[Setup Jenkins Build to update code and run Behat Test]]
+* [[DKAN compliance with Project Open Data]]
+* [[Install wp mail smtp on wordpress sites]]
+* [[Requirements to use drush on Pantheon]]
+* [[RFS Model]]
+* [[Setup Jenkins Build to update code and run Behat Test]]
