@@ -13,7 +13,7 @@ The basic idea is that for each ticket a new branch is created. When the ticket 
 * Create pull request on Github
 
 ### Reviewing Pull Requests
-To grab a local version of a remote branch: `git git fetch origin; git checkout -b teos_awesome_feature origin/teos_awesome_feature`
+To grab a local version of a remote branch: `git fetch origin; git checkout -b teos_awesome_feature origin/teos_awesome_feature`
 
 ### Gotchas
 * Make sure to start from the master or current development branch when starting a new local feature branch
